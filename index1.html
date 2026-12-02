@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Наши друзья</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="catalog-page.js" defer></script>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#24547a">
+</head>
+<body>
+    <header class="v">
+        <h1>Магазин</h1>
+    </header>
+    <main class="page">
+
+        <nav>
+            <a href="index.html">На главную</a>
+            <a href="index2.html">Перейти к оформлению покупки</a>
+        </nav>
+        <h1>Наше предложение</h1>
+
+        <p>
+            <label for="search">Поиск по названию</label>
+            <input id="search" type="search" placeholder="Введите часть названия">
+        </p>
+        <div id="catalog-list" class="prod"></div>
+        <p id="status" role="status"></p>
+
+        <footer>
+            <p>Учебный прототип</p>
+        </footer>
+    </main>
+    <script>
+        if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./sw.js").catch((error) => {
+        console.error("Не удалось зарегистрировать service worker:", error);
+        });
+        }
+    </script>
+</body>
+</html>
