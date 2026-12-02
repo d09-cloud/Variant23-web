@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Наши друзья",
-  "short_name": "НД",
+  "name": "магазин",
+  "short_name": "М",
   "lang": "ru",
   "start_url": "./index.html",
   "scope": "./",
